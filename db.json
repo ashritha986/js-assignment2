@@ -1,0 +1,11 @@
+{
+  "students": [
+    {
+      "name": "Gandla Ashrita",
+      "email": "gandla.ashritha@wipro.com",
+      "course": "Java full stack",
+      "id": "kbyFcDlr-WY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
